@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ClickPilot Web</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header><div class="mark">◈</div><div><h1>ClickPilot <span>WEB</span></h1><p>Page click automation</p></div></header>
+  <section class="notice">Works only inside the active webpage. It cannot control your Windows desktop.</section>
+  <label>Click X <input id="x" type="number" min="0" value="300"></label>
+  <label>Click Y <input id="y" type="number" min="0" value="250"></label>
+  <label>Interval (ms) <input id="interval" type="number" min="100" max="60000" value="1000"></label>
+  <label>Repeat count <input id="count" type="number" min="1" max="10000" value="10"></label>
+  <p class="hint">Coordinates are relative to the visible page viewport. Use a low repeat count when testing.</p>
+  <div class="actions"><button id="start">Start</button><button id="stop" class="secondary">Stop</button></div>
+  <div id="status" role="status">Ready</div>
+  <script src="popup.js"></script>
+</body>
+</html>
